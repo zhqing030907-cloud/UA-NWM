@@ -237,3 +237,6 @@ data/
 *.pyo
 .ipynb_checkpoints/
 .DS_Store
+
+# --- local reproduction tooling (not part of the paper code) ---
+.tools/

@@ -1,0 +1,27 @@
+{
+  "paper": "Uncertainty-Aware World Model for Aerial Image-Goal Navigation",
+  "arxiv": "2608.05597v1",
+  "code_upstream_commit": "399960ce5fea5a3aa98084beaf44d92c2def9774",
+  "offline_ranking_table_1": {
+    "UA-NWM_deterministic": {
+      "8": {"ATE": 1.39, "RPE": 0.38},
+      "16": {"ATE": 1.33, "RPE": 0.36},
+      "32": {"ATE": 1.27, "RPE": 0.35},
+      "time_per_frame_ms": 8.06
+    },
+    "UA-NWM": {
+      "8": {"ATE": 1.26, "RPE": 0.35},
+      "16": {"ATE": 1.17, "RPE": 0.33},
+      "32": {"ATE": 1.09, "RPE": 0.30},
+      "time_per_frame_ms": 8.47
+    }
+  },
+  "offline_planning_table_2": {
+    "UA-NWM_deterministic": {"ATE": 1.26, "RPE": 0.35},
+    "UA-NWM": {"ATE": 1.22, "RPE": 0.33}
+  },
+  "comparison_policy": {
+    "official_raw_dump_recompute": "must match the paper at the displayed precision",
+    "fresh_inference": "report exact values and investigate any difference before assigning a tolerance"
+  }
+}
